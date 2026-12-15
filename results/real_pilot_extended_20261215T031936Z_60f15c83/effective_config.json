@@ -1,0 +1,39 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "epochs": [
+    6,
+    30,
+    60,
+    120
+  ],
+  "limit_per_class": null,
+  "repeats": 20,
+  "shots": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "qubits": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "max_seconds": 600,
+  "max_rss_mib": 3072,
+  "profile": "extended",
+  "run_id": "real_pilot_extended_20261215T031936Z_60f15c83"
+}

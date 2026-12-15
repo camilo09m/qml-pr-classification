@@ -1,0 +1,9 @@
+{
+  "kind": "real_documented_pilot",
+  "sha256": "1920571a5cbe80c266a0f8c4eae5010079e1cdeafcf04edeba9d54bd97ae10c7",
+  "features": [
+    "title",
+    "body"
+  ],
+  "split_seed": 42
+}

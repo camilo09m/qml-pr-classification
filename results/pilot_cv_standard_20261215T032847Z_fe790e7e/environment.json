@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-12-15T03:28:47.517793+00:00",
+  "versions": {
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-machine-learning": "0.9.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "psutil": "7.2.2"
+  },
+  "git_commit": "33a9face56e4cee327f8d9ddf696acf0e67daa4f",
+  "machine": {
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "cpu": "x86_64",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "ram_total_bytes": 41360510976,
+    "ram_available_bytes": 26357854208,
+    "cgroup_memory_limit_bytes": null,
+    "effective_available_bytes": 26357854208
+  },
+  "source_sha256": {
+    "configs/benchmark.json": "c3f41d657e465ea6ae92e7626b186fb25d908e865ee48ccb115ea22f12dfdfe9",
+    "configs/experimento.json": "55da266f56b417418b647a7437268b5ecdeeb0b39c72ad073095efbdbb97e893",
+    "configs/extension.json": "84db223379fffad78052ebe9a9c3a8f6f6b825f63845ecb77c9c1f2b91826418",
+    "configs/tariffs.json": "f39d963ee3de7d1b894430afe21ec7b191c0a3f57bc5386165bb8229df3175b0",
+    "src/qml_pr/__init__.py": "2a6e02efaf7c769b8546c4d01f561e97d1cfc4b56c24f4062870a691e1ad1115",
+    "src/qml_pr/benchmark.py": "65c28dad982c7ee3d0c1162cd8dd6fa2a33c0fb9d3fe44619d1e64b64720143d",
+    "src/qml_pr/benchmark_worker.py": "bc4f1ff97283746242ac62d31343785b4a2442b0fe9635d6a311abeed987067d",
+    "src/qml_pr/common.py": "8de93852f964551f8bfa108c773ee3297ddbc78485c53458b8ccbe540f8b9d0a",
+    "src/qml_pr/data.py": "946fb3fd3e98163fd98a4079540edd65064dd4cbc39368370c1a90b62c77fa9b",
+    "src/qml_pr/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/qml_pr/experiments/aer.py": "c175b9788a608c21e17be17d6607c488e2f5f298b5150e3d7e8dd137f0e4f69b",
+    "src/qml_pr/experiments/core.py": "55d45284276b04a98cbe286113a897c3c755716ce0bf5c58e40a9a31df58078b",
+    "src/qml_pr/experiments/illustrations.py": "28606f1aed9b096097a747f4206fb32317b8fc2eec0d2f46cb783caae53c065f",
+    "src/qml_pr/experiments/portability.py": "339b70ac849fbd62f75055c649c141ad1352425fc6f3cd9f29601ee0e1467992",
+    "src/qml_pr/experiments/quantum.py": "2f2d21a07cbe64c9a92dcde4da7d16c0a2613a6eeb0ba0f2065fcb5b66ab2b88",
+    "src/qml_pr/experiments/representation.py": "79db954a2ee37df915bcbedd3c236bccc4b30d246bc0f1bc0e8670e9f9f96c12",
+    "src/qml_pr/experiments/supervised.py": "9cd57810317a7f47ab02a2474fff99c6b8229df2c31888e76f7c954b42ca3b89",
+    "src/qml_pr/experiments/teaching.py": "1e015534f5405822bc82994e8f0a0d422edc31183280f9828157aa5cab45df4b",
+    "src/qml_pr/models.py": "0d9f539e01d7af5c7d004daf8bbde1179471f794a4d285d19a366670c0b08ff3",
+    "src/qml_pr/training.py": "0b0beda94d9047f570d86eab031cdbec3f78c1368d380ca39a699673c45e6501"
+  }
+}

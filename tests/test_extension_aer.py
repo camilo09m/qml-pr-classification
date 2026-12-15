@@ -28,3 +28,17 @@ def test_spinq_probabilities_distinguish_qubit_order():
     assert spinq_probabilities({"10": 1.}, ["ZI", "IZ", "ZZ"]) == [1., -1., -1.]
     with pytest.raises(ValueError):
         spinq_probabilities({"10": .1}, ["ZI"])
+
+
+def test_bound_probe_roundtrips_qasm_and_compiles_for_aer(tmp_path):
+    from qiskit import qasm2
+    from qml_pr.experiments.portability import bound_probe
+    circuit = QuantumCircuit(2, 2)
+    circuit.x(0)
+    circuit.measure(range(2), range(2))
+    path = tmp_path / "probe.qasm"
+    qasm2.dump(circuit, path)
+    engine = backend()
+    compiled = bound_probe(path, engine)
+    counts = engine.run(compiled, shots=16, seed_simulator=21).result().get_counts()
+    assert counts == {"01": 16}

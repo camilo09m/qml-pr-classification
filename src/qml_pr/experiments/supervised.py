@@ -301,3 +301,40 @@ def _classification_figures(out, reports, epoch):
         ax.plot(list(FAMILIES), np.mean(scores, axis=0), marker="o", label=model)
     ax.legend(fontsize=7, ncols=2)
     save()
+
+
+def development_cv(root, out, cfg):
+    """Paired neural validation within the real pilot, with independent test IDs removed."""
+    settings, frame, fixed = experiment_data(root, cfg, out, real=True)
+    dev = np.concatenate((fixed["fit"], fixed["validation"]))
+    dev = np.sort(dev)
+    groups = frame.repository.iloc[dev]
+    labels = frame.label.iloc[dev]
+    folds = StratifiedGroupKFold(3, shuffle=True, random_state=42)
+    cv = {**cfg, "epochs": [min(30, max(cfg["epochs"]))]}
+    seed = cfg["seeds"][0]
+    names = ["ANN-8", "QNN-B", "QNN-D"]
+    rows, assignments = [], []
+    for fold, (fit, validation) in enumerate(folds.split(dev, labels, groups), 1):
+        partitions = {"fit": dev[fit], "validation": dev[validation]}
+        if frame.label.iloc[partitions["fit"]].nunique() != 5:
+            raise ValueError(f"Fold {fold} sin representación de todas las clases de ajuste.")
+        for part, ids in partitions.items():
+            assignments.append(frame.iloc[ids][["pr_id", "repository", "label"]].assign(fold=fold, split=part))
+        data, _, _ = features(settings, frame, partitions, 4)
+        for name in names:
+            set_seed(seed)
+            model = (nn.Sequential(nn.Linear(4, 8), nn.Tanh(), nn.Linear(8, 5)) if name == "ANN-8"
+                     else Hybrid(variant(name[-1]), seed))
+            def checkpoint(epoch):
+                return out / f"{name}_fold{fold}_{epoch}.pt"
+            history = fit_model(model, data, cv, seed, True, checkpoint)
+            pred, _ = predict(model, data["validation"])
+            report = metrics(data["validation"][1], pred)
+            rows.append({"fold": fold, "model": name, "seed": seed,
+                         "epochs": max(cv["epochs"]), "macro_f1": report["macro_f1"],
+                         "accuracy": report["accuracy"], "seconds": history.seconds.sum()})
+    table = pd.DataFrame(rows)
+    table.to_csv(out / "metrics.csv", index=False)
+    pd.concat(assignments).to_csv(out / "folds.csv", index=False)
+    return table.groupby("model").macro_f1.agg(["mean", "std"])

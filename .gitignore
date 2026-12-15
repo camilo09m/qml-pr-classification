@@ -39,3 +39,4 @@ Thumbs.db
 /results/*/pilot_snapshot.csv
 /results/*_standard_*/*.pt
 /results/*_extended_*/*.pt
+/results/*_extended_*/synthetic_dataset.csv
