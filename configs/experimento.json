@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "test_size": 54,
+  "n_components": 4,
+  "max_features": 5000,
+  "epochs": 6,
+  "learning_rate": 0.03,
+  "batch_size": 215,
+  "shots": 2048,
+  "cv_folds": 5,
+  "run_cv": false,
+  "expected_counts": {"F1": 97, "F2": 76, "F3": 62, "F4": 16, "F5": 18},
+  "expected_test_counts": {"F1": 20, "F2": 15, "F3": 12, "F4": 3, "F5": 4}
+}

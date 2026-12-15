@@ -1,0 +1,19 @@
+{
+  "copied_at_utc": "2026-10-04T18:54:26.128686+00:00",
+  "source_repo": "https://github.com/camilo09m/msr-cicd-study",
+  "source_commit": "8c3ad5052edb47cfa04878b48f0c2e18bf18e1a9",
+  "files": [
+    {
+      "file": "ci_cd_pr_filtered.csv",
+      "source_path": "/home/camilo/UFRO/2026-1/Mineria de Repositorio de Software/msr-cicd-study/data/ci_cd_pr_filtered.csv",
+      "sha256": "060b2d39afba009ba8de8ee7459aa352aa4e1d2435ac8a2b3bbfdaf4abf0819e"
+    },
+    {
+      "file": "codebook.csv",
+      "source_path": "/home/camilo/UFRO/2026-1/Mineria de Repositorio de Software/msr-cicd-study/data/codebook.csv",
+      "sha256": "974277a3307f5e4759beb3f522fc4c49901b516168697ceb65fd365e7e2b350b"
+    }
+  ],
+  "final_labels_available": false,
+  "note": "Las frecuencias finales del codebook son agregadas. No permiten recuperar la etiqueta de cada PR. Las categorizaciones previas al consenso no se usan como verdad final."
+}
