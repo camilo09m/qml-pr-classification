@@ -1,0 +1,9 @@
+{
+  "kind": "synthetic",
+  "sha256": "9d3c2008195274a047043a6c54faa8b42ebc4a8af3385a243797e1ddf67912ca",
+  "features": [
+    "title",
+    "body"
+  ],
+  "split_seed": 42
+}

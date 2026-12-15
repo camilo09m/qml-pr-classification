@@ -33,3 +33,9 @@ dist/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Local smoke runs and redundant pilot snapshots
+/results/*_smoke_*/
+/results/*/pilot_snapshot.csv
+/results/*_standard_*/*.pt
+/results/*_extended_*/*.pt

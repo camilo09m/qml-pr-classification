@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-15T03:10:15.944549+00:00",
+  "versions": {
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-machine-learning": "0.9.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "psutil": "7.2.2"
+  },
+  "git_commit": "a1b36a3365f59f11f8661bf16e3437c262ab4815",
+  "machine": {
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "cpu": "x86_64",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "ram_total_bytes": 41360510976,
+    "ram_available_bytes": 26171949056,
+    "cgroup_memory_limit_bytes": null,
+    "effective_available_bytes": 26171949056
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "max_abs_error": 3.5762786865234375e-07,
+  "tolerance": 2e-06,
+  "active_parameters": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "source": {
+    "copied_at_utc": "2026-10-04T18:54:26.128686+00:00",
+    "source_repo": "https://github.com/camilo09m/msr-cicd-study",
+    "source_commit": "8c3ad5052edb47cfa04878b48f0c2e18bf18e1a9",
+    "files": [
+      {
+        "file": "ci_cd_pr_filtered.csv",
+        "source_path": "/home/camilo/UFRO/2026-1/Mineria de Repositorio de Software/msr-cicd-study/data/ci_cd_pr_filtered.csv",
+        "sha256": "060b2d39afba009ba8de8ee7459aa352aa4e1d2435ac8a2b3bbfdaf4abf0819e"
+      },
+      {
+        "file": "codebook.csv",
+        "source_path": "/home/camilo/UFRO/2026-1/Mineria de Repositorio de Software/msr-cicd-study/data/codebook.csv",
+        "sha256": "974277a3307f5e4759beb3f522fc4c49901b516168697ceb65fd365e7e2b350b"
+      }
+    ],
+    "final_labels_available": false,
+    "note": "Las frecuencias finales del codebook son agregadas. No permiten recuperar la etiqueta de cada PR. Las categorizaciones previas al consenso no se usan como verdad final."
+  },
+  "sha256": "060b2d39afba009ba8de8ee7459aa352aa4e1d2435ac8a2b3bbfdaf4abf0819e",
+  "real_prs": 269,
+  "repositories": 159,
+  "missing": {
+    "title": 0,
+    "body": 5,
+    "ci_patches": 1
+  },
+  "category_count": 19,
+  "aggregate_consensus": {
+    "F1": 97,
+    "F2": 76,
+    "F3": 62,
+    "F4": 16,
+    "F5": 18
+  },
+  "initial_agreements_reported": 40,
+  "final_labels_verified": 194,
+  "files": {
+    "Categorizacion PR's - Categorizacion Camilo.csv": {
+      "sha256": "c382c2235f917815055990cb558c885341b50d57f9332455c4cbb33994f24631",
+      "rows": 269,
+      "unique_ids": 269,
+      "ids_in_corpus": 269,
+      "fields": [
+        "pr_id",
+        "number",
+        "title",
+        "state",
+        "created_at",
+        "closed_at",
+        "merged_at",
+        "repo_url",
+        "Unnamed: 8",
+        "agent",
+        "body",
+        "ci_filenames",
+        "ci_n_files",
+        "ci_statuses",
+        "ci_additions",
+        "ci_deletions",
+        "ci_changes",
+        "ci_commit_messages",
+        "ci_patches",
+        "html_url",
+        "Categoria",
+        "Definición",
+        "Cita motivo"
+      ]
+    },
+    "Categorizacion PR's - Caracterizacion Gonzalo.csv": {
+      "sha256": "292ecfe69f60a37a68d63eec5f911d451ede0229235c5fdb44e4020d4189c36b",
+      "rows": 269,
+      "unique_ids": 269,
+      "ids_in_corpus": 269,
+      "fields": [
+        "pr_id",
+        "number",
+        "title",
+        "state",
+        "created_at",
+        "closed_at",
+        "merged_at",
+        "agent",
+        "Unnamed: 8",
+        "ci_n_files",
+        "ci_statuses",
+        "ci_additions",
+        "ci_deletions",
+        "ci_changes",
+        "repo_url",
+        "ci_filenames",
+        "body",
+        "ci_patches",
+        "html_url",
+        "Clasificación",
+        "Justificacion "
+      ]
+    },
+    "discusion_pr.csv": {
+      "sha256": "f2f4e0b0417a933826512766d6c220a6d9d350e5b85f648a53ca7ad6f5339c78",
+      "rows": 194,
+      "unique_ids": 194,
+      "ids_in_corpus": 194,
+      "fields": [
+        "pr_id",
+        "number",
+        "title",
+        "html_url",
+        "code_gonzalo",
+        "categoria_gonzalo",
+        "justificacion_gonzalo",
+        "code_camilo",
+        "categoria_camilo",
+        "definicion_camilo",
+        "cita_camilo",
+        "tipo_desacuerdo"
+      ]
+    }
+  },
+  "unresolved_in_public_matrix": 75,
+  "pilot_family_counts": {
+    "F2": 74,
+    "F3": 54,
+    "F1": 45,
+    "F4": 12,
+    "F5": 9
+  },
+  "pilot_category_counts": {
+    "C04": 40,
+    "C12": 37,
+    "C05": 27,
+    "C14": 21,
+    "C07": 11,
+    "C15": 9,
+    "C08": 7,
+    "C13": 7,
+    "C18": 7,
+    "C17": 6,
+    "C06": 6,
+    "C16": 5,
+    "C11": 3,
+    "C10": 3,
+    "C09": 2,
+    "C01": 2,
+    "C19": 1
+  },
+  "pilot_repositories": 119,
+  "mapping_sha256": "117ba1b29942f51ec56673b139df593fd515a794ecb5eb9b684ee6306c0e3459",
+  "agreement_identities_verified": 0
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "model": "ANN",
+    "initial_predictions": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "final_predictions": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "initial_loss": 0.7833858728408813,
+    "final_loss": 0.002542778616771102,
+    "accuracy": 1.0,
+    "parameters": 22,
+    "max_update": {
+      "0.weight": 3.5020058155059814,
+      "0.bias": 1.8848481178283691,
+      "2.weight": 3.5205230712890625,
+      "2.bias": 0.3832792043685913
+    },
+    "training_seconds": 0.0617980280003394
+  },
+  {
+    "model": "QNN",
+    "initial_predictions": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "final_predictions": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "initial_loss": 0.7370468378067017,
+    "final_loss": 0.024001967161893845,
+    "accuracy": 1.0,
+    "parameters": 14,
+    "max_update": {
+      "quantum.weight": 1.2744762897491455,
+      "head.weight": 5.402785301208496,
+      "head.bias": 0.32778337597846985
+    },
+    "training_seconds": 0.31619418599984783
+  }
+]
