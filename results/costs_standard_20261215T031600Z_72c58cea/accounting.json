@@ -1,0 +1,29 @@
+{
+  "source": "comparison_standard_20261215T031343Z_903b3ce8",
+  "gradient": "PyTorch reverse-mode through exact state",
+  "jobs_qpu": 0,
+  "shots_training": 0,
+  "parameter_shift": false,
+  "qpu_cost_measured": null,
+  "qpu_scenario_from": "shots_standard_20261215T031055Z_6e94161e",
+  "currency": "USD",
+  "tariffs": {
+    "currency": "USD",
+    "hourly": {
+      "cloud_cpu": null,
+      "cloud_gpu": null
+    },
+    "local_watts": null,
+    "local_kwh": null,
+    "qpu_reference": "https://aws.amazon.com/braket/pricing/",
+    "qpu_formula": "billable_tasks * task_rate + executed_shots * shot_rate, or reservation hours * reservation rate",
+    "verified_on": "2026-12-14",
+    "qpu_example": {
+      "backend": "Rigetti Cepheus",
+      "region": "US West (N. California)",
+      "task_usd": 0.3,
+      "shot_usd": 0.000425,
+      "task_per_bound_circuit": true
+    }
+  }
+}

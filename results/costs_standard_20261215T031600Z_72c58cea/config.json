@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "epochs": [
+    6,
+    30,
+    60
+  ],
+  "limit_per_class": null,
+  "repeats": 10,
+  "shots": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "qubits": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "max_seconds": 300,
+  "max_rss_mib": 2048,
+  "profile": "standard",
+  "run_id": "costs_standard_20261215T031600Z_72c58cea"
+}

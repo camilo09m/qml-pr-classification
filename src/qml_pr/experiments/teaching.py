@@ -94,7 +94,22 @@ def costs(root, out, cfg):
                           else duration / 3600 * power / 1000 * energy_rate))
     table = pd.DataFrame(estimates, columns=["model", "scenario", "estimated_cost"])
     table.to_csv(out / "estimates.csv", index=False)
+    shots_runs = sorted(result.glob(f"shots_{profile}_*"), reverse=True)
+    shot_run = next((p for p in shots_runs if (p / "stability.json").exists()), None)
+    qpu_table = []
+    if shot_run is not None:
+        tariff = rates["qpu_example"]
+        for row in pd.read_csv(shot_run / "metrics.csv").drop_duplicates("shots").itertuples():
+            amount = row.circuits * tariff["task_usd"] + row.total_shots * tariff["shot_usd"]
+            qpu_table.append({"shots_per_circuit": row.shots, "hypothetical_tasks": row.circuits,
+                              "total_shots": row.total_shots, "theoretical_usd": amount})
+        pd.DataFrame(qpu_table).to_csv(out / "qpu_inference_scenario.csv", index=False)
+        ax, save = figure(out, "qpu_inference_scenario", "Shots por circuito", "USD hipotéticos")
+        ax.plot([r["shots_per_circuit"] for r in qpu_table], [r["theoretical_usd"] for r in qpu_table], marker="o")
+        ax.set_xscale("log", base=2)
+        save()
     write_json(out / "accounting.json", {"source": source.name, "gradient": "PyTorch reverse-mode through exact state",
                                          "jobs_qpu": 0, "shots_training": 0, "parameter_shift": False,
-                                         "qpu_cost": None, "currency": rates["currency"], "tariffs": rates})
+                                         "qpu_cost_measured": None, "qpu_scenario_from": shot_run.name if shot_run else None,
+                                         "currency": rates["currency"], "tariffs": rates})
     return median[["training_seconds", "forward_seconds", "backward_seconds", "parameters", "checkpoint_bytes"]]
