@@ -1,0 +1,9 @@
+{
+  "variant": "QNN-D",
+  "selection_metric": "validation_macro_f1",
+  "scores": {
+    "QNN-B": 0.1758176774866959,
+    "QNN-C": 0.16562883748961849,
+    "QNN-D": 0.17991727365865295
+  }
+}

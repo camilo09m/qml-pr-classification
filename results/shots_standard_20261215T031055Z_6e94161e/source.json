@@ -1,0 +1,6 @@
+{
+  "run_id": "ablation_standard_20261215T031032Z_b9b6848f",
+  "dataset": "synthetic",
+  "selected_variant": "D",
+  "stability": "mean agreement > .95 and mean absolute F1 gap <= .02"
+}

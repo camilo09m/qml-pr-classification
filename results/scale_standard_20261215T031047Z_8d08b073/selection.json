@@ -1,0 +1,5 @@
+{
+  "variant": null,
+  "selection_metric": "validation_macro_f1",
+  "scores": {}
+}

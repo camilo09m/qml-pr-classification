@@ -1,0 +1,79 @@
+{
+  "QNN-2q-2d": {
+    "qubits": 2,
+    "depth": 6,
+    "gates": 10,
+    "cx": 2,
+    "quantum_parameters": 6,
+    "observables": [
+      "ZI",
+      "IZ"
+    ]
+  },
+  "QNN-2q-4d": {
+    "qubits": 2,
+    "depth": 8,
+    "gates": 13,
+    "cx": 3,
+    "quantum_parameters": 6,
+    "observables": [
+      "ZI",
+      "IZ"
+    ]
+  },
+  "QNN-4q-4d": {
+    "qubits": 4,
+    "depth": 10,
+    "gates": 20,
+    "cx": 6,
+    "quantum_parameters": 10,
+    "observables": [
+      "ZIII",
+      "IIIZ"
+    ]
+  },
+  "QNN-4q-8d": {
+    "qubits": 4,
+    "depth": 11,
+    "gates": 24,
+    "cx": 6,
+    "quantum_parameters": 10,
+    "observables": [
+      "ZIII",
+      "IIIZ"
+    ]
+  },
+  "QNN-6q-4d": {
+    "qubits": 6,
+    "depth": 14,
+    "gates": 28,
+    "cx": 10,
+    "quantum_parameters": 14,
+    "observables": [
+      "ZIIIII",
+      "IIIIIZ"
+    ]
+  },
+  "QNN-8q-4d": {
+    "qubits": 8,
+    "depth": 18,
+    "gates": 36,
+    "cx": 14,
+    "quantum_parameters": 18,
+    "observables": [
+      "ZIIIIIII",
+      "IIIIIIIZ"
+    ]
+  },
+  "QNN-8q-8d": {
+    "qubits": 8,
+    "depth": 18,
+    "gates": 40,
+    "cx": 14,
+    "quantum_parameters": 18,
+    "observables": [
+      "ZIIIIIII",
+      "IIIIIIIZ"
+    ]
+  }
+}

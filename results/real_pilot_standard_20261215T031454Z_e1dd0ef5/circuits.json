@@ -1,0 +1,47 @@
+{
+  "QNN-A": {
+    "qubits": 2,
+    "depth": 9,
+    "gates": 15,
+    "cx": 3,
+    "quantum_parameters": 8,
+    "observables": [
+      "ZI",
+      "IZ"
+    ]
+  },
+  "QNN-B": {
+    "qubits": 2,
+    "depth": 8,
+    "gates": 13,
+    "cx": 3,
+    "quantum_parameters": 6,
+    "observables": [
+      "ZI",
+      "IZ"
+    ]
+  },
+  "QNN-C": {
+    "qubits": 2,
+    "depth": 5,
+    "gates": 10,
+    "cx": 0,
+    "quantum_parameters": 6,
+    "observables": [
+      "ZI",
+      "IZ"
+    ]
+  },
+  "QNN-D": {
+    "qubits": 2,
+    "depth": 8,
+    "gates": 13,
+    "cx": 3,
+    "quantum_parameters": 6,
+    "observables": [
+      "ZI",
+      "IZ",
+      "ZZ"
+    ]
+  }
+}

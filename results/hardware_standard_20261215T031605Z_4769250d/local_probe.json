@@ -1,0 +1,11 @@
+{
+  "checkpoint_run": "ablation_standard_20261215T031032Z_b9b6848f",
+  "pr_id": "DEMO_0185",
+  "variant": "B",
+  "observables": {
+    "ZI": 0.2255859375,
+    "IZ": 0.09619140625
+  },
+  "prediction": 4,
+  "seconds": 0.007100442000592011
+}

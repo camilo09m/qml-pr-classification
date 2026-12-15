@@ -1,0 +1,7 @@
+plataforma,interfaz_preparada,compatibilidad,simulacion_comprobada,hardware_comprobado,evidencia_o_bloqueo
+Aer,Python local,RY/RZ/CX y registro q1q0 probados,Sí,No aplica,local_probe.json
+SpinQit,Exportación QASM,Importación y mapeo NMR por verificar,No,No,Versión y SDK
+SpinQ Gemini,Exportación QASM,ZI/IZ requieren señal calibrada y orden verificado,No,No,"Modelo, SDK y acceso"
+QRydDemo,Exportación QASM,Adaptar al formato y topología del backend,No,No,Acceso y API
+IQM,Exportación QASM,Transpilar con el target de la estación,No,No,Endpoint y acceso
+IBM Quantum,Exportación QASM,Transpilar ISA y fijar registro de SamplerV2,No,No,Backend y acceso
