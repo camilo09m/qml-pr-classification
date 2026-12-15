@@ -1,0 +1,5 @@
+{
+  "smoke": {"seeds": [42], "epochs": [2], "limit_per_class": 8, "repeats": 1, "shots": [64], "qubits": [2], "max_seconds": 45, "max_rss_mib": 2048},
+  "standard": {"seeds": [42, 43, 44, 45, 46], "epochs": [6, 30, 60], "limit_per_class": null, "repeats": 10, "shots": [64, 128, 256, 512, 1024, 2048, 4096, 8192], "qubits": [2, 4, 6, 8], "max_seconds": 300, "max_rss_mib": 2048},
+  "extended": {"seeds": [42, 43, 44, 45, 46, 47, 48], "epochs": [6, 30, 60, 120], "limit_per_class": null, "repeats": 20, "shots": [64, 128, 256, 512, 1024, 2048, 4096, 8192], "qubits": [2, 4, 6, 8], "max_seconds": 600, "max_rss_mib": 3072}
+}
