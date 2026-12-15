@@ -1,0 +1,90 @@
+{
+  "timestamp_utc": "2026-10-04T19:04:39.536190+00:00",
+  "versions": {
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-machine-learning": "0.9.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "psutil": "7.2.2"
+  },
+  "git_commit": null,
+  "machine": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "cpu": "x86_64",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "ram_total_bytes": 41360543744,
+    "ram_available_bytes": 31154016256,
+    "cgroup_memory_limit_bytes": null,
+    "effective_available_bytes": 31154016256
+  },
+  "run_id": "capacidad_qubits_20261004T190439Z_e4da3d9c",
+  "benchmark_config": {
+    "seed": 42,
+    "method": "statevector",
+    "device": "CPU",
+    "precision": "double",
+    "depth_layers": 3,
+    "shots": 256,
+    "threads": 4,
+    "poll_seconds": 0.05,
+    "memory_fraction": 0.25,
+    "memory_budget_mib": 4096,
+    "memory_safety_factor": 2.0,
+    "baseline_reserve_mib": 256,
+    "profiles": {
+      "rapido": {
+        "min_qubits": 2,
+        "max_qubits": 16,
+        "step": 2,
+        "repeats": 1,
+        "timeout_seconds": 30
+      },
+      "capacidad": {
+        "min_qubits": 2,
+        "max_qubits": 32,
+        "step": 1,
+        "repeats": 2,
+        "timeout_seconds": 60
+      }
+    },
+    "min_qubits": 2,
+    "max_qubits": 32,
+    "step": 1,
+    "repeats": 2,
+    "timeout_seconds": 60,
+    "profile": "capacidad"
+  },
+  "hardware_at_start": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "cpu": "x86_64",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "ram_total_bytes": 41360543744,
+    "ram_available_bytes": 31152214016,
+    "cgroup_memory_limit_bytes": null,
+    "effective_available_bytes": 31152214016
+  },
+  "result": {
+    "largest_completed_qubits": 26,
+    "stop_reason": "omitido_memoria_estimada",
+    "profile": "capacidad",
+    "method": "statevector",
+    "device": "CPU",
+    "memory_budget_mib": 4096,
+    "repeats_required": 2,
+    "interpretation": "El dispositivo simuló al menos 26 qubits para este circuito, método y presupuesto.",
+    "scope": "Límite observado de simulación clásica para esta carga, sin medir qubits físicos ni entrenamiento QNN."
+  },
+  "memory_measurement": "RSS del proceso y descendientes; muestreo 50 ms + ru_maxrss del worker",
+  "timing": "wall_seconds incluye inicio/imports/transpilation; simulation_seconds mide Aer.run().result()",
+  "circuit_family": "3 capas RY/RZ aleatorias + CX vecinos + medición de todos los qubits",
+  "physical_qubits_measured": false
+}

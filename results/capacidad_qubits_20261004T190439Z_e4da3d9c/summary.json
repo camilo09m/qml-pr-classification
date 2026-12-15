@@ -1,0 +1,11 @@
+{
+  "largest_completed_qubits": 26,
+  "stop_reason": "omitido_memoria_estimada",
+  "profile": "capacidad",
+  "method": "statevector",
+  "device": "CPU",
+  "memory_budget_mib": 4096,
+  "repeats_required": 2,
+  "interpretation": "El dispositivo simuló al menos 26 qubits para este circuito, método y presupuesto.",
+  "scope": "Límite observado de simulación clásica para esta carga, sin medir qubits físicos ni entrenamiento QNN."
+}

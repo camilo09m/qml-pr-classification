@@ -1,0 +1,90 @@
+{
+  "timestamp_utc": "2026-10-04T19:10:11.850665+00:00",
+  "versions": {
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2",
+    "qiskit-machine-learning": "0.9.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "psutil": "7.2.2"
+  },
+  "git_commit": null,
+  "machine": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "cpu": "x86_64",
+    "logical_cpus": 16,
+    "physical_cpus": 8,
+    "ram_total_bytes": 41360543744,
+    "ram_available_bytes": 29810810880,
+    "cgroup_memory_limit_bytes": null,
+    "effective_available_bytes": 29810810880
+  },
+  "run_id": "resultados_parciales_20261004T191011Z_c1ae5bce",
+  "dataset_mode": "demo_sintetico",
+  "config": {
+    "seed": 42,
+    "test_size": 54,
+    "n_components": 4,
+    "max_features": 5000,
+    "epochs": 6,
+    "learning_rate": 0.03,
+    "batch_size": 215,
+    "shots": 2048,
+    "cv_folds": 5,
+    "run_cv": false,
+    "expected_counts": {
+      "F1": 97,
+      "F2": 76,
+      "F3": 62,
+      "F4": 16,
+      "F5": 18
+    },
+    "expected_test_counts": {
+      "F1": 20,
+      "F2": 15,
+      "F3": 12,
+      "F4": 3,
+      "F5": 4
+    }
+  },
+  "cv_executed": false,
+  "train_size": 215,
+  "test_size": 54,
+  "source_hashes": {
+    "/home/camilo/UFRO/2026-2/Computacion y Programacion Cuantica/qml-pr-classification/data/raw/ci_cd_pr_filtered.csv": "060b2d39afba009ba8de8ee7459aa352aa4e1d2435ac8a2b3bbfdaf4abf0819e",
+    "/home/camilo/UFRO/2026-2/Computacion y Programacion Cuantica/qml-pr-classification/data/raw/codebook.csv": "974277a3307f5e4759beb3f522fc4c49901b516168697ceb65fd365e7e2b350b"
+  },
+  "dataset_used_sha256": "9d3c2008195274a047043a6c54faa8b42ebc4a8af3385a243797e1ddf67912ca",
+  "split_sha256": "07cc71696b2773c3cf8d4afcc005e4800bd4a48d774171831d484a6113d8e218",
+  "circuit": {
+    "qubits": 2,
+    "input_features": 4,
+    "quantum_weights": 8,
+    "depth": 9,
+    "gates": {
+      "ry": 6,
+      "rz": 6,
+      "cx": 3
+    },
+    "observables": [
+      "ZI",
+      "IZ"
+    ],
+    "precision": 0.0,
+    "backend": "StatevectorEstimator (CPU, ideal exact)",
+    "training_shots": null
+  },
+  "inactive_quantum_parameters": [
+    "theta[5]",
+    "theta[7]"
+  ],
+  "process_rss_scope": "RSS después de cada época; no es una medición del pico de RAM",
+  "training_device": "CPU",
+  "processed_directory": "/home/camilo/UFRO/2026-2/Computacion y Programacion Cuantica/qml-pr-classification/data/processed/resultados_parciales_20261004T191011Z_c1ae5bce",
+  "models_directory": "/home/camilo/UFRO/2026-2/Computacion y Programacion Cuantica/qml-pr-classification/models/resultados_parciales_20261004T191011Z_c1ae5bce"
+}

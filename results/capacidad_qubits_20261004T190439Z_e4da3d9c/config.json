@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "method": "statevector",
+  "device": "CPU",
+  "precision": "double",
+  "depth_layers": 3,
+  "shots": 256,
+  "threads": 4,
+  "poll_seconds": 0.05,
+  "memory_fraction": 0.25,
+  "memory_budget_mib": 4096,
+  "memory_safety_factor": 2.0,
+  "baseline_reserve_mib": 256,
+  "profiles": {
+    "rapido": {
+      "min_qubits": 2,
+      "max_qubits": 16,
+      "step": 2,
+      "repeats": 1,
+      "timeout_seconds": 30
+    },
+    "capacidad": {
+      "min_qubits": 2,
+      "max_qubits": 32,
+      "step": 1,
+      "repeats": 2,
+      "timeout_seconds": 60
+    }
+  },
+  "min_qubits": 2,
+  "max_qubits": 32,
+  "step": 1,
+  "repeats": 2,
+  "timeout_seconds": 60,
+  "profile": "capacidad"
+}

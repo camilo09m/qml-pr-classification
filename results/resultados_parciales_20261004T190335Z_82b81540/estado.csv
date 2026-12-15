@@ -1,0 +1,7 @@
+Resultado,Estado
+Dataset y frecuencias del informe,Validados con PRs reales y codebook
+Split / pipeline / entrenamiento ANN–QNN,Ejecutado sobre demo_sintetico
+QNN exacta frente a shots,54 inferencias sobre demo_sintetico
+Validación cruzada,Pendiente (opcional)
+Etiquetas finales reales,Pendientes
+SpinQ / QRydDemo / IQM / IBM,Pendientes; requieren acceso y validación específica

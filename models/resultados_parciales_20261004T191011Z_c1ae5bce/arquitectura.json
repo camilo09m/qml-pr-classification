@@ -1,0 +1,6 @@
+{
+  "ann": "4->2->5 tanh",
+  "qnn": "2 qubits + 2->5 head",
+  "seed": 42,
+  "dataset_mode": "demo_sintetico"
+}
