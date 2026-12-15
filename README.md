@@ -105,3 +105,25 @@ Las pruebas comprueban que el test no ajuste el vocabulario, que los campos de r
 - [TorchConnector y modelos híbridos](https://qiskit-community.github.io/qiskit-machine-learning/tutorials/05_torch_connector.html).
 - [StatevectorEstimator V2](https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.primitives.StatevectorEstimator).
 - [AerSimulator: método, memoria y truncamiento](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html).
+
+## Ampliación experimental y Avance 02
+
+La auditoría recuperó 194 decisiones documentadas mediante `discusion_pr.csv` y el codebook de la investigación original. El notebook 03 cruza IDs y URLs, valida los códigos elegidos y genera el piloto. La sección histórica anterior describe el modo del notebook 01, que exige cobertura completa y sigue usando su demostración sintética cuando el consenso completo falta.
+
+Usa [el resumen de experimentos](docs/avance02/experiment-summary.md), [la discusión](docs/avance02/experimental-discussion.md) y [el índice de evidencias](docs/avance02/evidence-index.csv) para identificar los artefactos del informe. La [matriz de trazabilidad](docs/avance02/professor-feedback-matrix.md) vincula las observaciones con sus notebooks y figuras.
+
+Para ejecutar los notebooks nuevos en orden, activa el entorno de Python y ejecuta desde la raíz. El perfil por omisión es `smoke`. Se requiere el notebook 06 antes de 08, 09 y 12, y 10 antes de 11. Cada ejecución crea una carpeta nueva.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export QML_PROFILE=smoke
+python -m jupyter nbconvert --to notebook --execute \
+  --ExecutePreprocessor.timeout=420 --output-dir=/tmp \
+  notebooks/0[3-9]_*.ipynb notebooks/1[0-2]_*.ipynb
+```
+
+Repite con `QML_PROFILE=standard` para las comparaciones principales. El perfil `extended` aumenta el presupuesto de comparación y el número de repeticiones. Ajusta los límites de entrenamiento en [configs/extension.json](configs/extension.json). El mecanismo comprueba el tiempo por época y RSS por lote. El RSS incluye bibliotecas cargadas y es una medida del proceso completo.
+
+La comparación nueva usa diferenciación reversa a través del estado exacto implementado en PyTorch y contrastado con Qiskit. La medición con shots y ruido se ejecuta en Aer. El notebook 12 guarda una muestra exportable y [el protocolo de portabilidad](docs/avance02/hardware-protocol.md) documenta los pasos de calibración y los bloqueos por plataforma.
+
+El [CSV de 194 casos etiquetados](data/processed/pr_dataset_labeled.csv) apunta al artefacto de la corrida estándar de recuperación. El extracto de decisiones por ID se versiona por separado de los textos para mantener verificable la procedencia. Los notebooks originales y sus resultados de octubre siguen en sus rutas históricas.

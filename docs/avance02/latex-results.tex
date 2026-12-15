@@ -1,0 +1,62 @@
+% Compilar desde el repositorio con booktabs y graphicx.
+\begin{table}[htbp]
+\centering
+\caption{Resultados estándar con ponderación, cinco semillas para las redes.}
+\label{tab:qml-standard}
+\begin{tabular}{lrrrr}
+\toprule
+Modelo & F1 sint. & Acc. sint. & F1 piloto & Acc. piloto \\
+\midrule
+ANN-2 & 0.549 & 0.730 & 0.132 & 0.169 \\
+ANN-32d & 0.867 & 0.922 & 0.163 & 0.306 \\
+ANN-8 & 0.707 & 0.859 & 0.167 & 0.294 \\
+Logística & 0.622 & 0.852 & 0.264 & 0.438 \\
+Mayoritaria & 0.108 & 0.370 & 0.116 & 0.406 \\
+QNN-A & 0.358 & 0.470 & 0.079 & 0.131 \\
+QNN-B & 0.357 & 0.481 & 0.083 & 0.119 \\
+QNN-C & 0.389 & 0.493 & 0.138 & 0.212 \\
+QNN-D & 0.419 & 0.515 & 0.126 & 0.175 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.82\linewidth]{results/reduction_standard_20261215T031018Z_53844237/variance.pdf}
+\caption{Varianza explicada en textos de PR reales.}
+\label{fig:qml-reduction}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.82\linewidth]{results/ablation_standard_20261215T031032Z_b9b6848f/sensitivity.pdf}
+\caption{Sensibilidad de los parámetros cuánticos.}
+\label{fig:qml-ablation}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.82\linewidth]{results/shots_standard_20261215T031055Z_6e94161e/agreement.pdf}
+\caption{Estabilidad de predicción con shots en Aer.}
+\label{fig:qml-shots}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.82\linewidth]{results/noise_standard_20261215T031119Z_6dd81918/agreement.pdf}
+\caption{Concordancia bajo ruido artificial.}
+\label{fig:qml-noise}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Comparación histórica y ampliación. Los números estándar son medias de cinco semillas y se obtuvieron bajo un protocolo diferente.}
+\label{tab:qml-history}
+\begin{tabular}{lrrr}
+\toprule
+Modelo & F1 histórico sint. & F1 estándar sint. & F1 piloto real \\
+\midrule
+ANN $4\to2\to5$ & 0.179 & 0.549 & 0.132 \\
+QNN-A & 0.287 & 0.358 & 0.079 \\
+QNN-B & --- & 0.357 & 0.083 \\
+QNN-D & --- & 0.419 & 0.126 \\
+Regresión logística & --- & 0.622 & 0.264 \\
+\bottomrule
+\end{tabular}
+\end{table}

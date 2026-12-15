@@ -34,3 +34,9 @@ Los módulos históricos reutilizables son `data` (lectura, validación, TF-IDF 
 ### Higiene Git
 
 Se registraron diez archivos `.pyc` rastreados: siete en `src/qml_pr/__pycache__` (init, benchmark, benchmark_worker, common, data, models y training) y tres en `tests/__pycache__` (conftest, test_benchmark y test_protocol). No se observaron otros temporales rastreados. La limpieza se realizará en un commit independiente. Los notebooks originales y resultados de octubre se conservan.
+
+## Continuación y ubicación de la evidencia
+
+El primer commit documentó el estado verificado. El commit `6e1b538` retiró los diez archivos de bytecode del índice con `git rm --cached`. El commit `47f9fb5` recuperó ambos notebooks históricos byte por byte, los módulos y los insumos originales. La verificación final de esa recuperación pasó las 13 pruebas históricas. Los artefactos previamente versionados de octubre se conservaron intactos.
+
+La recuperación amplió la evidencia a 194 adjudicaciones explícitas de la matriz pública. Sus limitaciones y la implementación están documentadas en [data/raw/README.md](../data/raw/README.md). El [resumen del Avance 02](avance02/experiment-summary.md) y [su índice](avance02/evidence-index.csv) registran el estado posterior de cada fase y los resultados que la sustentan.
